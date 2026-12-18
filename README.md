@@ -222,13 +222,32 @@ through simulation, assertions, and functional coverage.
 
 **My goal:** Building a strong foundation in digital design, RTL development, SystemVerilog, and UVM-based functional verification through continuous learning and hands-on projects.
 
+## 🧠 Engineering Mindset
+
+- 📋 **Understand the specification before writing RTL.**
+- ✍️ Write clean, modular, readable, and synthesizable RTL code.
+- ⏱️ Pay attention to clocking, reset behavior, and sequential timing.
+- 🧪 Verify functionality rather than relying only on successful compilation.
+- 🌊 Debug systematically using simulation waveforms and logs.
+- 🎯 Explore corner cases, boundary conditions, and unexpected input sequences.
+- 🔍 Compare actual design behavior with expected results.
+- 🔄 Build reusable and structured verification environments using SystemVerilog and UVM.
+- 📊 Use assertions and functional coverage to improve verification quality.
+
 ## 🎓 Education
 
-**B.Tech — Electronics and Communication Engineering**
+### 🎓 Bachelor of Technology (B.Tech) — Electronics and Communication Engineering 
+ **Madanapalle Institute of Technology & Science (MITS),Deemed to be University** 
+ 
+📅 2022 – 2026 | **CGPA: 8.8/10**
 
-Madanapalle Institute of Technology & Science (MITS), Deemed to be University.
+### 🏫 Intermediate (MPC)
+**Narayana Junior College**  
+📅 2020 – 2022 | **Percentage: 90%**
 
-`2022 – 2026` | **CGPA: 8.8/10**
+### 🏫 Secondary School Certificate (SSC)
+**Zilla Parishad High School**  
+📅 2020 | **Percentage: 98%**
 
 ## 📜 Certifications
 
@@ -236,11 +255,6 @@ Madanapalle Institute of Technology & Science (MITS), Deemed to be University.
 - 🐍 Python for Beginners — Simplilearn
 - 📘 NPTEL — Introduction to Machine Learning
 
-## 🤖 AI Tools
-
-I use AI tools to support learning, documentation, debugging assistance, and engineering workflows.
-
-`ChatGPT` • `Claude` • `Gemini`
 
 ## 📊 GitHub Statistics
 
