@@ -15,7 +15,6 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
 
 </div>
-
 <h2>🔷 About Me</h2>
 
 <p>
@@ -58,3 +57,181 @@ through simulation, assertions, and functional coverage.
 | 🌊 Debugging | Analyzing waveforms and resolving mismatches |
 | 🏭 ASIC Flow | Understanding synthesis and physical implementation |
 
+## 🛠️ Technical Skills
+
+<details open>
+<summary><b>🔹 Digital Design & RTL Design</b></summary>
+
+![Combinational Logic](https://img.shields.io/badge/Combinational_Logic-0f2027?style=flat-square)
+![Sequential Logic](https://img.shields.io/badge/Sequential_Logic-0f2027?style=flat-square)
+![FSM](https://img.shields.io/badge/FSM_Design-0f2027?style=flat-square)
+![Counters](https://img.shields.io/badge/Counters-0f2027?style=flat-square)
+![Shift Registers](https://img.shields.io/badge/Shift_Registers-0f2027?style=flat-square)
+![ALU](https://img.shields.io/badge/ALU_Design-0f2027?style=flat-square)
+![Multiplexers](https://img.shields.io/badge/Multiplexers-0f2027?style=flat-square)
+![Verilog HDL](https://img.shields.io/badge/Verilog_HDL-0f2027?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-0f2027?style=flat-square)
+
+
+</details>
+
+<details open>
+<summary><b>🔹 Functional Verification & UVM</b></summary>
+
+![UVM](https://img.shields.io/badge/UVM_1.2-0f2027?style=flat-square)
+![Functional Verification](https://img.shields.io/badge/Functional_Verification-0f2027?style=flat-square)
+![Testbench](https://img.shields.io/badge/Testbench_Development-0f2027?style=flat-square)
+![Self Checking](https://img.shields.io/badge/Self--Checking_Testbenches-0f2027?style=flat-square)
+![Scoreboard](https://img.shields.io/badge/Scoreboard-0f2027?style=flat-square)
+![SVA](https://img.shields.io/badge/SystemVerilog_Assertions-0f2027?style=flat-square)
+![Constrained Random](https://img.shields.io/badge/Constrained--Random_Verification-0f2027?style=flat-square)
+![Functional Coverage](https://img.shields.io/badge/Functional_Coverage-0f2027?style=flat-square)
+
+</details>
+
+<details open>
+<summary><b>🔹 ASIC Design Flow</b></summary>
+
+![RTL Design](https://img.shields.io/badge/RTL_Design-0f2027?style=flat-square)
+![Simulation](https://img.shields.io/badge/Simulation-0f2027?style=flat-square)
+![Design Verification](https://img.shields.io/badge/Design_Verification-0f2027?style=flat-square)
+![Synthesis](https://img.shields.io/badge/Logic_Synthesis-0f2027?style=flat-square)
+![STA](https://img.shields.io/badge/Static_Timing_Analysis-0f2027?style=flat-square)
+![Physical Design](https://img.shields.io/badge/Physical_Design_Basics-0f2027?style=flat-square)
+![RTL to GDSII](https://img.shields.io/badge/RTL--to--GDSII-0f2027?style=flat-square)
+
+</details>
+
+<details open>
+<summary><b>🔹 EDA Tools & Simulation</b></summary>
+
+![QuestaSim](https://img.shields.io/badge/QuestaSim-0f2027?style=flat-square)
+![ModelSim](https://img.shields.io/badge/ModelSim-0f2027?style=flat-square)
+![Vivado](https://img.shields.io/badge/Xilinx_Vivado-0f2027?style=flat-square)
+![EDA Playground](https://img.shields.io/badge/EDA_Playground-0f2027?style=flat-square)
+![Cadence Genus](https://img.shields.io/badge/Cadence_Genus-0f2027?style=flat-square)
+![Cadence Innovus](https://img.shields.io/badge/Cadence_Innovus-0f2027?style=flat-square)
+![NCLaunch](https://img.shields.io/badge/NCLaunch-0f2027?style=flat-square)
+![GVim](https://img.shields.io/badge/GVim-0f2027?style=flat-square)
+
+</details>
+
+<details open>
+<summary><b>🔹 Programming & Development Environment</b></summary>
+
+![Linux](https://img.shields.io/badge/Linux-0f2027?style=flat-square&logo=linux&logoColor=00E5FF)
+![GitHub](https://img.shields.io/badge/GitHub-0f2027?style=flat-square&logo=github&logoColor=00E5FF)
+
+</details>
+
+<details open>
+<summary><b>🔹 AI Tools</b></summary>
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-0f2027?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-0f2027?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-0f2027?style=flat-square)
+
+</details>
+
+<details open>
+<summary><b>🔹 Professional Skills</b></summary>
+
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-0f2027?style=flat-square)
+![Team Collaboration](https://img.shields.io/badge/Team_Collaboration-0f2027?style=flat-square)
+![Adaptability](https://img.shields.io/badge/Adaptability-0f2027?style=flat-square)
+
+</details>
+
+## 🔬 Featured Research — RV32IM RISC-V Processor
+
+**Design and Physical Implementation of an RV32IM RISC-V Core in 7-nm Technology Using Cadence EDA Flow**
+
+- 🖥️ Designed and implemented a 32-bit RV32IM RISC-V processor using Verilog HDL.
+- 🏭 Executed the ASIC RTL-to-GDSII design flow using Cadence EDA tools.
+- ⚡ Targeted 7-nm technology with emphasis on timing closure, area optimization, and power efficiency.
+- 📄 Published research in the IEEE Xplore Digital Library.
+
+**IEEE Publication:** [Read Research Paper](https://ieeexplore.ieee.org/abstract/document/11559546)
+
+## 📂 Featured Projects
+
+### 1. Asynchronous FIFO Verification Using SystemVerilog UVM
+
+**Technologies:** SystemVerilog | UVM 1.2 | QuestaSim
+
+- Developed a reusable UVM-based verification environment for an asynchronous FIFO.
+- Implemented modular write and read agents with drivers, monitors, sequencers, and sequences.
+- Developed transaction-based communication using UVM TLM.
+- Implemented a scoreboard using a transaction queue to verify FIFO write and read data.
+- Verified read/write behavior and full/empty conditions.
+- Performed simulation, assertion checking, coverage analysis, and waveform debugging.
+
+### 2. Memory Verification Using Front-Door and Back-Door Access
+
+**Technologies:** Verilog | ModelSim | QuestaSim | Vivado
+
+- Designed and verified memory using Verilog HDL.
+- Developed a task-based testbench covering:
+  - Backdoor Write → Backdoor Read
+  - Backdoor Write → Frontdoor Read
+  - Frontdoor Write → Frontdoor Read
+  - Frontdoor Write → Backdoor Read
+- Used `$readmemh`, `$writememh`, and `$value$plusargs` for memory initialization and access control.
+- Verified functionality across multiple test-case combinations.
+
+## 📘 Currently Learning
+
+- Advanced SystemVerilog concepts.
+- UVM verification methodology.
+- Functional coverage and assertions.
+- Constrained-random verification.
+- ASIC RTL-to-GDSII design flow.
+- Digital design and verification best practices.
+
+## 🎓 Education
+
+**B.Tech — Electronics and Communication Engineering**
+
+Madanapalle Institute of Technology & Science (MITS), Deemed to be University.
+
+`2022 – 2026` | **CGPA: 8.8/10**
+
+## 📜 Certifications
+
+- 🔬 VLSI SoC Design using Verilog HDL — Maven Silicon (2025)
+- 🐍 Python for Beginners — Simplilearn
+- 📘 NPTEL — Introduction to Machine Learning
+
+## 🤖 AI Tools
+
+I use AI tools to support learning, documentation, debugging assistance, and engineering workflows.
+
+`ChatGPT` • `Claude` • `Gemini`
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=VAMSI-243&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=VAMSI-243&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VAMSI-243&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+</div>
+
+## 🤝 Connect With Me
+
+I'm interested in opportunities related to **RTL Design, Design Verification, and ASIC Development**.
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:vamsipayasampalli24@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/payasampllivamsi/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0f2027?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/VAMSI-243)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=00E5FF&animation=fadeIn" width="100%"/>
+
+**RTL Design • Functional Verification • Continuous Learning**
+
+</div>
