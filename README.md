@@ -188,6 +188,40 @@ through simulation, assertions, and functional coverage.
 - ASIC RTL-to-GDSII design flow.
 - Digital design and verification best practices.
 
+## 🚀 RTL Design & Verification Learning Journey
+
+<div align="center">
+
+![Digital Logic](https://img.shields.io/badge/01-Digital_Logic-0f2027?style=for-the-badge)
+➡️
+![Verilog](https://img.shields.io/badge/02-Verilog-203a43?style=for-the-badge)
+➡️
+![RTL Design](https://img.shields.io/badge/03-RTL_Design-2c5364?style=for-the-badge)
+
+⬇️
+
+![FSM](https://img.shields.io/badge/04-FSMs-0f2027?style=for-the-badge)
+➡️
+![Memory FIFO](https://img.shields.io/badge/05-Memory_%26_FIFO-203a43?style=for-the-badge)
+➡️
+![UART APB](https://img.shields.io/badge/06-UART_%26_APB-2c5364?style=for-the-badge)
+
+⬇️
+
+![Testbenches](https://img.shields.io/badge/07-Testbenches-0f2027?style=for-the-badge)
+➡️
+![SystemVerilog](https://img.shields.io/badge/08-SystemVerilog-203a43?style=for-the-badge)
+➡️
+![Functional Verification](https://img.shields.io/badge/09-Functional_Verification-2c5364?style=for-the-badge)
+
+⬇️
+
+![UVM](https://img.shields.io/badge/10-UVM_-006B7A?style=for-the-badge&logoColor=00E5FF)
+
+</div>
+
+**My goal:** Building a strong foundation in digital design, RTL development, SystemVerilog, and UVM-based functional verification through continuous learning and hands-on projects.
+
 ## 🎓 Education
 
 **B.Tech — Electronics and Communication Engineering**
