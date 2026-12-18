@@ -268,18 +268,18 @@ through simulation, assertions, and functional coverage.
 
 </div>
 
-## 🤝 Connect With Me
-
-I'm interested in opportunities related to **RTL Design, Design Verification, and ASIC Development**.
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:vamsipayasampalli24@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/payasampllivamsi/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0f2027?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/VAMSI-243)
+ <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=00E5FF&animation=fadeIn" width="100%"/>
+### 🤝 Let's design and verify reliable digital hardware.
 
-**RTL Design • Functional Verification • Continuous Learning**
+**RTL Design • SystemVerilog • UVM • Functional Verification • ASIC Design Flow**
+
+[![Email](https://img.shields.io/badge/Email-vamsipayasampalli24%40gmail.com-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0f2027)](mailto:vamsipayasampalli24@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-payasampllivamsi-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=0f2027)](https://www.linkedin.com/in/payasampllivamsi/)
+[![GitHub](https://img.shields.io/badge/GitHub-VAMSI--243-0f2027?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0f2027)](https://github.com/VAMSI-243)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=180&section=footer&text=Thanks%20for%20Visiting!&fontSize=32&fontColor=00E5FF&animation=fadeIn&fontAlignY=75" width="100%" alt="Thanks for visiting!" />
 
 </div>
